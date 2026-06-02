@@ -1,0 +1,28 @@
+// Rooms and room cards
+Room, Conservatory, C
+Room, Kitchen, K
+Room, Ballroom, B
+Room, Billiard Room, R
+Room, Library, L
+Room, Study, S
+Room, Dining Room, D
+Room, Lounge, O
+Room, Hall, H
+// other spaces on board
+Space, Unused, X
+Space, Walkway, W
+// Players
+// name, color (rgb), human/computer, starting loc (row, col)
+Player, Goldenrod, 218, 165, 32, human, 0, 4
+Player, Honeydew, 240, 255, 240, computer, 0, 19
+Player, Chartreuse, 223, 255, 0, computer, 9, 0
+Player, Old Lace, 253, 245, 230, computer, 20, 0
+Player, Chiffon, 107, 113, 88, computer, 24, 9
+Player, Mille, 123, 63, 0, computer, 24, 19
+// Weapons
+Weapon, Machete
+Weapon, Revolver
+Weapon, Katar
+Weapon, Harmonica Gun
+Weapon, Hook Sword
+Weapon, Man Catcher
