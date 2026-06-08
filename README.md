@@ -82,25 +82,18 @@ data/
 
 ## Running the Game
 
-### Docker (easiest)
+### From source (command line)
 
-The game uses a Swing GUI, so Docker needs access to your display via X11.
+**Requirements:** Java 11+
 
-**Linux:**
 ```bash
-xhost +local:docker
-docker build -t cluegame .
-docker run -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix cluegame
+git clone https://github.com/EmilyPerry0/ClueGame.git
+cd ClueGame
+javac -d out src/clueGame/*.java
+java -cp out clueGame.ClueGame
 ```
 
-**macOS** (requires [XQuartz](https://www.xquartz.org/)):
-```bash
-xhost +localhost
-docker build -t cluegame .
-docker run -e DISPLAY=host.docker.internal:0 cluegame
-```
-
-### From source
+### From source (IDE)
 
 **Requirements:** Java 11+, any IDE with JUnit 5 support (Eclipse, IntelliJ)
 
